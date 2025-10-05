@@ -5,7 +5,7 @@ build/
 tmp/
 temp/
 
-.env
 
 init.sql
 .DS_Store
+config.bat
